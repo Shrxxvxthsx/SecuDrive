@@ -1,0 +1,8 @@
+
+{
+  "name": "SecuDrive Secure Storage",
+  "description": "A high-performance, secure cloud storage and file sharing system with advanced permission controls, activity monitoring, and administrative analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
